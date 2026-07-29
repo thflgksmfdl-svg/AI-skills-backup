@@ -1,0 +1,30 @@
+/.claude/skills/
+
+# Local environment and machine-specific settings
+.env
+.env.*
+!.env.example
+settings.local.json
+*.local.json
+
+# Dependencies
+node_modules/
+
+# Generated coverage artifacts inside shared skills
+.agents/skills/ui-styling/scripts/.coverage
+
+# Common secret files
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.csr
+*.secrets
+secrets.*
+token
+token.*
+tokens.json
+credentials.json
+
